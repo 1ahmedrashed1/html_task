@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta  charset="UTF-8" />
+    <title>head tail</title>
+    <style>
+      button{
+        background-color: rgb(64, 207, 88);
+        
+      }
+    </style>
+  </head>
+
+  <body>
+    <title>head tail</title>
+    <h3>HEAD OR TAIL</h3>
+    
+    <script>
+      let randomVar = Math.random();
+      let myChoise = '';
+      let comChoise = '';
+      let result = '';
+    </script>
+    
+    <button onclick="
+    myChoise = 'head';
+    randomVar = Math.random();
+    
+    if( randomVar < 0.5 ){
+      toss = 'tail';
+    }else{
+      toss = 'head';
+    }
+
+    if(toss === myChoise){
+      result ='you win';
+    }else{
+      result ='you lose';
+    }
+    
+    alert(`You choose head, the output of the toss is ${toss}. ${result}`);
+    ">HEAD</button>
+
+    <button onclick="
+    myChoise = 'tail';
+    randomVar = Math.random();
+    
+    if( randomVar < 0.5 ){
+      toss = 'tail';
+    }else{
+      toss = 'head';
+    }
+
+    if(toss === myChoise){
+      result ='you win';
+    }else{
+      result ='you lose';
+    }
+    
+    alert(`You choose tail, the output of the toss is ${toss}. ${result}`);
+    ">TAIL</button>
+    
+    
+  </body>
+</html>
